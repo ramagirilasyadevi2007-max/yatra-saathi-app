@@ -1,0 +1,19 @@
+project_id = "ssotbzbrkwwnqjtjyjmb"
+
+[functions.crowd-predict]
+verify_jwt = false
+
+[functions.find-stays]
+verify_jwt = false
+
+[functions.travel-chat]
+verify_jwt = false
+
+[functions.find-parking]
+verify_jwt = false
+
+[functions.find-food]
+verify_jwt = false
+
+[functions.find-route]
+verify_jwt = false
